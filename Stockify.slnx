@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BusinessLogicLayer/BusinessLogicLayer.csproj" />
+  <Project Path="Core/Core.csproj" />
+  <Project Path="DataAccessLayer/DataAccessLayer.csproj" />
+  <Project Path="Entities/Entities.csproj" />
+  <Project Path="UI/UI.csproj" />
+</Solution>
